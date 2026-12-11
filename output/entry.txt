@@ -1,0 +1,1 @@
+It works on my machine — every test mocked the payment API, so at 4:17 a.m. the first real Visa met code that had only ever imagined money.
